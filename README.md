@@ -98,7 +98,7 @@ This is an early release.
 - Searching `resume` does not also find files named `CV`.
 - Last-opened dates come from Spotlight and can be missing or approximate.
 - Not notarised and no automatic updates, so build it yourself.
-- Tested on Apple silicon with macOS 26. The Intel build compiles but has not been run on an Intel Mac, and macOS 14 and 15 are untested.
+- The app has been tried on Apple silicon with macOS 26. GitHub also runs the checks and builds it on an Intel Mac with macOS 15, but the app itself has not been used there. macOS 14 is untested.
 
 ## Contributing
 
